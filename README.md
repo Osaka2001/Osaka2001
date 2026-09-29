@@ -38,3 +38,5 @@ The products listed here are commercial systems built for real businesses and cl
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/osama-waheeb-al-shibani/)
+
+- [Product Case Studies](https://github.com/Osaka2001/product-case-studies)

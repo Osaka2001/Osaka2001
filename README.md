@@ -14,7 +14,7 @@ I turn early-stage ideas into operating businesses and dependable digital produc
 
 ## Featured AI Engineering Project
 
-### Portable Customer AI Agents
+### Customer AI Orchestration Platform
 
 A private, reusable Arabic/English multi-agent customer-assistant platform designed to move beyond generic chatbots while remaining safe for public customers and portable across businesses.
 
@@ -28,7 +28,7 @@ A private, reusable Arabic/English multi-agent customer-assistant platform desig
 - Signed confirmations, idempotency, replay protection, and transactional safeguards for customer actions
 - Arabic/English prompt-injection defenses, privacy isolation, adversarial tests, shadow evaluation, and rollback controls
 
-The source repository is private to protect reusable intellectual property. A non-confidential architecture case study is available in [Selected Product Case Studies](https://github.com/Osaka2001/product-case-studies#4-portable-customer-ai-agents).
+The source repository is private to protect reusable intellectual property. A non-confidential architecture case study is available in [Selected Product Case Studies](https://github.com/Osaka2001/product-case-studies#4-customer-ai-orchestration-platform).
 
 ## Selected Commercial Products
 

@@ -1,19 +1,38 @@
 # Osama Waheeb Al-Shibani
 
-**Innovation & Digital Transformation Project Manager | Technical Venture Builder**
+**Digital Transformation Project Manager | Technical Venture Builder | AI Product Architect**
 
-I turn early-stage ideas into operating businesses and digital products—connecting feasibility, brand strategy, product planning, hands-on technical delivery, launch, and continuous improvement.
+I turn early-stage ideas into operating businesses and dependable digital products—connecting feasibility, product strategy, hands-on technical delivery, AI architecture, launch, and continuous improvement.
 
 ## What I Do
 
 - Lead ventures from feasibility studies and requirements through delivery, launch, and growth
 - Build ERP, e-commerce, bilingual service, and AI-enabled products
 - Connect business strategy, branding, product management, software delivery, QA, and operations
+- Architect portable customer AI systems with RAG, bounded multi-agent workflows, secure tools, privacy controls, and production evaluation
 - Use AI-assisted development workflows to accelerate delivery while retaining ownership of architecture, quality, and outcomes
+
+## Featured AI Engineering Project
+
+### Portable Customer AI Agents
+
+A private, reusable Arabic/English multi-agent customer-assistant platform designed to move beyond generic chatbots while remaining safe for public customers and portable across businesses.
+
+**Architecture:** PHP 8.3+ · Laravel 12 reference host · Ports and Adapters · RAG · Researcher/Executor/Reviewer orchestration · MCP and allowlisted tools · Human approval · Consent-based memory · Encrypted transcripts · Tracing and evaluations
+
+**Engineering focus:**
+
+- Framework-neutral contracts with replaceable model, vector, memory, tool, MCP, and telemetry adapters
+- Grounded retrieval with tenant visibility, provenance, untrusted-evidence framing, and response verification
+- Hard limits for time, steps, tokens, tool calls, parallel specialists, and cost
+- Signed confirmations, idempotency, replay protection, and transactional safeguards for customer actions
+- Arabic/English prompt-injection defenses, privacy isolation, adversarial tests, shadow evaluation, and rollback controls
+
+The source repository is private to protect reusable intellectual property. A non-confidential architecture case study is available in [Selected Product Case Studies](https://github.com/Osaka2001/product-case-studies#4-portable-customer-ai-agents).
 
 ## Selected Commercial Products
 
-- **APP-ADD (Abaad)** — Venture-building company platform with a bilingual Laravel website, admin system, and AI assistant
+- **APP-ADD (Abaad)** — Venture-building company platform with a bilingual Laravel website, admin system, and customer-facing multi-agent assistant
 - **LiBaas (لباس)** — Licensed web and desktop ERP for clothing and footwear retailers
 - **Pharmacy ERP** — Multi-location system covering POS, procurement, inventory, finance, HR, and reporting
 - **Saql** — Coaching business developed from feasibility and brand identity through website and admin CMS
@@ -25,11 +44,11 @@ I turn early-stage ideas into operating businesses and digital products—connec
 
 ## Technical Toolkit
 
-Laravel · PHP · MySQL · JavaScript · REST APIs · Flutter · SQLite · Supabase · Shopify · Salla · Git · Figma · Canva · Microsoft Project · Gemini integrations · Retrieval-augmented assistants
+Laravel · PHP · MySQL · JavaScript · REST APIs · Flutter · SQLite · Supabase · Shopify · Salla · Git · Ports and Adapters · RAG · Multi-Agent Orchestration · AI Safety & Evals · Gemini integrations
 
 ## How I Work
 
-I combine business analysis, project leadership, branding, product strategy, and hands-on software delivery. My focus is building commercially useful products—not isolated technical demos.
+I combine business analysis, project leadership, product strategy, architecture, and hands-on software delivery. My focus is building commercially useful, secure, and operable products—not isolated technical demos.
 
 ## Commercial Work & Source-Code Policy
 
